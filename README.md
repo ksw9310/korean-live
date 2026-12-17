@@ -1,3 +1,30 @@
+# KoreanLive
+
+온라인 한국어 수업 예약 및 화상 수업 플랫폼 프로젝트.
+
+## 기술 스택
+
+Next.js · TypeScript · Prisma · Clerk · Stripe · Daily
+
+## 구현 범위
+
+튜터 탐색, 학생/튜터 대시보드, 예약 및 크레딧, 화상 수업
+
+## 서비스
+
+- https://koreanlive.live
+
+## 로컬 실행
+
+```bash
+npm install
+npm run dev
+```
+
+프로젝트에 필요한 환경변수는 별도로 설정합니다. 운영 환경의 비밀키, 사용자 데이터, 인증 정보는 커밋하지 않습니다. 실제 배포 환경과 기능별 설정은 프로젝트 구성에 따라 다를 수 있습니다.
+
+## 기존 개발 문서
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
